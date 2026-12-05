@@ -1,0 +1,11 @@
+.local/
+.tools/
+target/
+*.log
+node_modules/
+.env
+
+deliverables/
+.env.*
+*.pem
+*.key

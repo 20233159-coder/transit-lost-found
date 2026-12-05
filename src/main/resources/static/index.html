@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#163c39">
+  <meta name="description" content="버스와 지하철의 분실물을 한 곳에서 찾는 대중교통 통합 분실물센터">
+  <title>다시, 만남 — 대중교통 통합 분실물센터</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="주 메뉴">
+      <a class="brand" href="#search" aria-label="다시, 만남 홈">
+        <span class="brand-symbol">↗<span>↙</span></span>
+        <span>다시, 만남<small>TRANSIT LOST & FOUND</small></span>
+      </a>
+      <div class="nav-label">내 물건을 찾는 가장 가까운 길</div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="mini-illustration"><span>☂</span><i></i><b>?</b></div>
+        <h3>물건은 잃어도,<br>마음은 잃지 않도록.</h3>
+        <p>버스부터 지하철까지<br>한 곳에서 연결해 드려요.</p>
+        <button class="text-button" id="guide-button">이용 안내 <span>↗</span></button>
+      </div>
+      <div class="sidebar-footer">대중교통 통합 분실물센터 <span>2026</span></div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+        <div class="breadcrumb"><span>부산의 일상을 잇다</span><i></i><strong id="breadcrumb-page">습득물 찾기</strong></div>
+        <div class="topbar-right">
+          <span class="connection" id="connection"><i></i><span>서버 연결 확인 중</span></span>
+          <button class="account-button" id="account-button">로그인 <span>↗</span></button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1" aria-live="polite"><div class="initial-loading"><span class="loader"></span><p>일상으로 돌아가는 길을 준비하고 있어요.</p></div></main>
+      <footer class="page-footer"><span>다시, 만남 <i>·</i> 대중교통 통합 분실물센터</span><span>교육용 시연 서비스 · 예시 데이터</span></footer>
+    </div>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
